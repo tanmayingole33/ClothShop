@@ -1,0 +1,83 @@
+*{
+    @import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
+;    --c1 : #231919;
+    --c2 : #770523;
+    --c3 : #53131E;
+    --c4 : #EDC483;
+    --c5 : #F4D9B5;
+    background-color: var(--c1);
+    color: #F8EDED;
+    box-sizing:border-box;
+}
+
+
+.product-page {
+    margin: 40px 10vw;
+    display: flex;
+    gap: 20px;
+
+}
+
+.product-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 50%;
+}
+
+.product-gallery-item img {
+    width: 100%; 
+    height: 100%;
+    object-fit: fill;
+}
+.product-gallery-item {
+   
+    background-color: #f0f0f0; /* Placeholder color */
+    height: 350px;
+    width: 280px;
+    border: 1px solid #ddd;
+}
+
+.product-details {
+    width: 45%;
+}
+
+.product-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-category {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.size-selection, .quantity-selection, .action-buttons, .social-share, .delivery-details {
+    margin-bottom: 15px;
+}
+
+.size-option {
+    margin-right: 5px;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.add-to-cart, .add-to-wishlist {
+    margin-right: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.accordion-section .accordion-item {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}

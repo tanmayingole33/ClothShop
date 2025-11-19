@@ -1,0 +1,35 @@
+/* TV */
+@media screen and (min-width: 1200px) {
+    body {
+      font-size: 24px;
+    }
+  }
+  
+  /* Desktop */
+  @media screen and (min-width: 992px) and (max-width: 1199px) {
+    body {
+      font-size: 20px;
+    }
+  }
+  
+  /* Laptop */
+  @media screen and (min-width: 768px) and (max-width: 991px) {
+    body {
+      font-size: 18px;
+    }
+  }
+  
+  /* Tablet */
+  @media screen and (min-width: 481px) and (max-width: 767px) {
+    body {
+      font-size: 16px;
+    }
+  }
+  
+  /* Phone */
+  @media screen and (max-width: 480px) {
+    body {
+      font-size: 14px;
+    }
+  }
+  

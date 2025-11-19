@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Account</title>
+    <link rel="stylesheet" href="accStyle.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="flex justifyContentCenter">
+        <nav class="flex">
+            <div class="logo style-script-regular" onclick="window.location.href='../index.html';">Shop</div>
+            <div class="navBtns">
+                <div class="home" onclick="window.location.href='../index.html';"><img src="../res/home.svg" alt="home"> Home</div>
+                <div class="account" onclick="window.location.href='account.html';"><img src="../res/account.svg" alt="Account">Account</div>
+                <div class="about" onclick="window.location.href='about.html';"><img src="../res/about.svg" alt="About">About</div>
+            </div>
+        </nav>
+    </div>
+    <section class="auth-section" id="authSection">
+        <div class="form-wrapper" id="formWrapper">
+            <div class="form-container login-form" id="loginForm">
+                <h2 class="form-title">Login</h2>
+                <form class="form">
+                    <input type="email" class="input-field" placeholder="Email" id="loginEmail" required>
+                    <input type="password" class="input-field" placeholder="Password" id="loginPassword" required>
+                    <button type="button" class="form-btn" onclick="handleLogin()">Login</button>
+                    <p class="form-text">Don't have an account? <span class="toggle-link" onclick="showSignup()">Sign Up</span></p>
+                </form>
+            </div>
+            
+            <div class="form-container signup-form hidden" id="signupForm">
+                <h2 class="form-title">Sign Up</h2>
+                <form class="form">
+                    <input type="text" class="input-field" placeholder="Username" id="signupUsername" required>
+                    <input type="email" class="input-field" placeholder="Email" id="signupEmail" required>
+                    <input type="password" class="input-field" placeholder="Password" id="signupPassword" required>
+                    <button type="button" class="form-btn" onclick="handleSignup()">Sign Up</button>
+                    <p class="form-text">Already have an account? <span class="toggle-link" onclick="showLogin()">Login</span></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="accJavascript.js"></script>
+</body>
+</html>
